@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://postai-portugal.github.io/enciclopedia-ebooks/sitemap.xml
